@@ -1,0 +1,28 @@
+# シークレット（Discord webhook 等は絶対にコミットしない）
+.env
+.env.bak*
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code（マシン固有・実行時ファイル）
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+.claude/scheduled_tasks.lock
+
+# 一時的なダイジェスト本文（投稿用ドラフト）
+digest*.md
+_drafts/
